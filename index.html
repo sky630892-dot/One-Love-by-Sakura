@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7dce6">
+  <meta name="description" content="One Love By Сакура — салон красоты. Маникюр, педикюр, брови, ресницы, лазерная эпиляция, парикмахерские услуги и макияж.">
+  <title>One Love By Сакура — салон красоты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#f5cbd9;--rose:#d77e9e;--deep:#573746;--ink:#402b35;--cream:#fff8fb;--glass:rgba(255,255,255,.58)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#fff8fb,#f9e4ec 48%,#f3d1df);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:22px 22px;z-index:-1}
+    a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:13px clamp(18px,5vw,76px);background:rgba(255,247,251,.78);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.8);box-shadow:0 8px 35px #9c58751a}
+    .brand{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(19px,2.1vw,27px);line-height:1.05;color:#8d4e68}.brand small{display:block;font-size:12px;text-align:right;letter-spacing:2px;font-family:Manrope,sans-serif;font-style:normal;color:#b66d89}
+    .nav{display:flex;gap:clamp(14px,3vw,38px);align-items:center;justify-content:center}.nav a{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#81566a;transition:.25s}.nav a:hover{color:#d45e8b;transform:translateY(-2px)}
+    .book{justify-self:end;border:0;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,#e99ab7,#c9688e);color:white;font-weight:800;letter-spacing:.5px;box-shadow:0 8px 22px #c66b914d;cursor:pointer;transition:.25s}.book:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 13px 28px #c66b9166}
+    .hero{min-height:690px;display:grid;place-items:center;position:relative;padding:70px 20px 100px;isolation:isolate;background:linear-gradient(90deg,rgba(58,30,43,.55),rgba(75,38,55,.08)),url('assets/hero-3d.jpg') center 42%/cover no-repeat;overflow:hidden}
+    .hero:after{content:"";position:absolute;inset:auto -5% -90px;height:180px;background:linear-gradient(transparent,#f9e5ed);z-index:-1}
+    .hero-content{display:none;width:min(1100px,100%);color:white;text-align:left;animation:rise 1s both}.eyebrow{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:#ffe4ee}.hero h1{font-family:'Playfair Display',serif;font-size:clamp(54px,9vw,116px);line-height:.95;font-weight:500;margin:18px 0 8px;text-shadow:0 8px 35px #4a1f35aa}.hero h1 em{display:block;font-size:.52em;margin:16px 0 0 9%;color:#ffdce8}.hero p{font-size:13px;letter-spacing:4px;text-transform:uppercase;margin:30px 0 0;color:#ffeaf1}.scrollhint{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);color:white;font-size:11px;letter-spacing:3px;text-transform:uppercase;display:flex;gap:12px;align-items:center}.scrollhint span{display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:50%;width:34px;height:34px;font-size:18px}
+    .section{width:min(1160px,calc(100% - 40px));margin:0 auto;padding:90px 0}.section-head{text-align:center;margin-bottom:42px}.kicker{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:#b46b87}.section h2{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,68px);font-weight:500;margin:8px 0;color:#824b64}.section-head p{color:#986f80;font-size:13px;letter-spacing:1px}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service-card{position:relative;min-height:230px;padding:28px;border:1px solid #fff;background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(255,238,245,.55));border-radius:26px;box-shadow:0 18px 45px #9d58751a,inset 0 1px 0 #fff;transform-style:preserve-3d;transition:transform .35s,box-shadow .35s;overflow:hidden}.service-card:before{content:"";position:absolute;width:170px;height:170px;right:-58px;top:-70px;border-radius:50%;background:radial-gradient(circle,#fff9 0,#e9a9c1 35%,transparent 70%);filter:blur(2px)}.service-card:hover{transform:perspective(900px) rotateX(4deg) rotateY(-4deg) translateY(-8px);box-shadow:0 25px 55px #9d587533}.service-icon{font-size:35px;display:block;margin-bottom:20px;filter:drop-shadow(0 7px 7px #b36b8840)}.service-card h3{font-family:'Playfair Display',serif;font-size:25px;font-weight:500;color:#874c66;margin:0 0 12px}.service-card p{font-size:13px;line-height:1.8;color:#866b77;margin:0;max-width:95%}.service-card .num{position:absolute;right:24px;bottom:20px;font-family:'Playfair Display',serif;font-size:27px;color:#d99ab2;opacity:.8}
+    .wide-card{grid-column:span 2;min-height:205px;display:flex;gap:25px;align-items:center}.wide-card .service-icon{font-size:54px;min-width:65px}.wide-card h3{margin-bottom:8px}
+    .quote{margin:25px auto 0;text-align:center;padding:58px 22px;border-radius:34px;background:linear-gradient(120deg,#d985a4,#b95f83);color:white;box-shadow:0 25px 55px #b55e8040;position:relative;overflow:hidden}.quote:before,.quote:after{content:"✿";position:absolute;font-size:110px;color:#ffffff20}.quote:before{left:20px;top:-35px}.quote:after{right:20px;bottom:-55px}.quote p{font-family:'Playfair Display',serif;font-size:clamp(25px,4vw,42px);font-style:italic;margin:0;position:relative}.quote small{display:block;margin-top:15px;letter-spacing:3px;font-size:10px;text-transform:uppercase;position:relative}
+    footer{padding:36px 20px 45px;text-align:center;color:#936b7d;font-size:12px;letter-spacing:1px}.footer-brand{font-family:'Playfair Display',serif;font-style:italic;font-size:26px;color:#95536e;margin-bottom:10px}
+    .modal{position:fixed;inset:0;z-index:50;display:none;place-items:center;padding:20px;background:#351c2bb3;backdrop-filter:blur(10px)}.modal.open{display:grid;animation:fade .25s}.modal-box{width:min(460px,100%);padding:42px 30px 35px;text-align:center;border-radius:30px;background:linear-gradient(145deg,#fffafd,#f6dce6);box-shadow:0 30px 100px #210f1c80;position:relative;animation:pop .35s}.close{position:absolute;right:18px;top:14px;border:0;background:none;font-size:28px;color:#a76b83;cursor:pointer}.modal-flower{font-size:40px}.modal h2{font-family:'Playfair Display',serif;font-size:38px;font-weight:500;color:#8c4d67;margin:10px 0}.modal p{color:#987384;font-size:13px;line-height:1.7}.phone{display:inline-block;margin:15px 0 8px;padding:15px 22px;border-radius:999px;background:linear-gradient(135deg,#e89ab6,#c7688e);color:white;font-size:21px;font-weight:800;box-shadow:0 10px 25px #c66b914d}.copy{display:block;margin:12px auto 0;border:1px solid #d99ab2;background:#fff9fc;color:#a45d7b;padding:10px 18px;border-radius:999px;cursor:pointer;font-weight:700}.copy:hover{background:#f9e6ee}
+    .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#573746;color:white;padding:12px 20px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.3s;z-index:80}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @media(max-width:760px){.topbar{grid-template-columns:1fr auto;padding:12px 16px}.nav{grid-column:1/-1;grid-row:2;order:3;padding-top:12px;gap:20px}.nav a{font-size:10px;letter-spacing:1px}.book{grid-column:2;grid-row:1;padding:10px 15px;font-size:12px}.hero{min-height:590px;background-position:55% center}.hero-content{text-align:center}.hero h1 em{margin-left:0}.service-grid{grid-template-columns:1fr 1fr;gap:13px}.service-card{padding:21px;min-height:220px}.service-card h3{font-size:21px}.service-card p{font-size:12px}.wide-card{grid-column:span 2}.section{padding:65px 0}}
+    @media(max-width:430px){.service-grid{grid-template-columns:1fr}.wide-card{grid-column:span 1;display:block}.wide-card .service-icon{font-size:35px}.hero{min-height:520px}.hero p{font-size:10px;letter-spacing:2px}.section{width:calc(100% - 30px)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">One Love<small>By Сакура</small></a>
+    <nav class="nav" aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#about">О салоне</a></nav>
+    <button class="book" type="button" data-book>Записаться ✦</button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">beauty • care • harmony</div>
+        <h1>One Love<em>By Сакура</em></h1>
+        <p>Пространство красоты и заботы о себе</p>
+      </div>
+      <a class="scrollhint" href="#services"><span>↓</span> Листайте ниже</a>
+    </section>
+    <section class="section" id="services">
+      <div class="section-head"><div class="kicker">Немного времени для себя</div><h2>Услуги</h2><p>Подчеркнём вашу красоту с нежностью и вниманием к деталям</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-icon">✧</span><h3>Маникюр</h3><p>Маникюр гель — аккуратные ногти и красивое стойкое покрытие.</p><span class="num">01</span></article>
+        <article class="service-card"><span class="service-icon">♡</span><h3>Педикюр</h3><p>Педикюр гель — ухоженность, комфорт и эстетика до кончиков пальцев.</p><span class="num">02</span></article>
+        <article class="service-card"><span class="service-icon">❀</span><h3>Брови и ресницы</h3><p>Коррекция бровей, ламинирование ресниц и бровей, наращивание ресниц.</p><span class="num">03</span></article>
+        <article class="service-card"><span class="service-icon">✿</span><h3>Депиляция</h3><p>Лазерная эпиляция — бережный уход и гладкость.</p><span class="num">04</span></article>
+        <article class="service-card wide-card"><span class="service-icon">〰</span><div><h3>Парикмахерские услуги</h3><p>Стрижки, окрашивание в один тон, сложное окрашивание (маслом), завивка волос, укладка паровым утюжком и локоны.</p></div><span class="num">05</span></article>
+        <article class="service-card"><span class="service-icon">✧</span><h3>Макияж</h3><p>Дневной и вечерний макияж для особенных моментов и каждого дня.</p><span class="num">06</span></article>
+      </div>
+    </section>
+    <section class="section" id="about" style="padding-top:0">
+      <div class="quote"><p>«Будь ещё красивее с One Love By Сакура»</p><small>Твоя красота — наше вдохновение</small></div>
+    </section>
+  </main>
+  <footer><div class="footer-brand">One Love By Сакура</div><div>С заботой о вашей красоте ♡</div><div style="margin-top:12px">Запись: +7 747 121 0909</div></footer>
+  <div class="modal" id="booking" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="modal-box"><button class="close" type="button" aria-label="Закрыть" id="closeModal">×</button><div class="modal-flower">🌸</div><h2 id="booking-title">Записаться</h2><p>Будем рады видеть вас в One Love By Сакура.<br>Позвоните нам или скопируйте номер для записи.</p><a class="phone" href="tel:+77471210909">+7 747 121 0909</a><button class="copy" type="button" id="copyPhone">Скопировать номер</button></div>
+  </div>
+  <div class="toast" id="toast" role="status">Номер скопирован ♡</div>
+  <script>
+    const modal=document.getElementById('booking');
+    const openModal=()=>{modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('closeModal').focus()};
+    const closeModal=()=>{modal.classList.remove('open');document.body.style.overflow=''};
+    document.querySelectorAll('[data-book]').forEach(b=>b.addEventListener('click',openModal));
+    document.getElementById('closeModal').addEventListener('click',closeModal);
+    modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+    document.getElementById('copyPhone').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('+7 747 121 0909')}catch(e){const t=document.createElement('textarea');t.value='+7 747 121 0909';document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}const toast=document.getElementById('toast');toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1900)});
+  </script>
+</body>
+</html>
